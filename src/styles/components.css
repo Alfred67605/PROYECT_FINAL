@@ -1,0 +1,21 @@
+.category-card, .product-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: transparent;
+}
+
+.category-card img, .product-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.category-card h3, .product-card h4 {
+  padding: .75rem 1rem;
+  margin: 0;
+}
+
+.product-card__info { padding: 0 1rem 1rem; }
+.product-card__info p { margin: .2rem 0 0; color: var(--muted); }
